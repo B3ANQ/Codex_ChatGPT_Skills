@@ -16,7 +16,7 @@ Chaque skill peut être ajouté **au démarrage d’un projet ou à n’importe 
 | `create-printable-3d-model` | Créer des modèles 3D paramétriques et cotés pour l’impression : dimensions, jeux d’assemblage, orientation, exports et contrôles STL | [Ouvrir le skill](create-printable-3d-model/SKILL.md) |
 | `create-ats-cv-figma` | Créer ou améliorer un CV Figma professionnel avec espace photo, variante ATS et contrôle du PDF exporté | [Ouvrir le skill](create-ats-cv-figma/SKILL.md) |
 | `create-professional-branding` | Concevoir une identité de marque professionnelle : positionnement, logo, couleurs, typographies, charte et déclinaisons, avec Figma si utile | [Ouvrir le skill](create-professional-branding/SKILL.md) |
-| `create-local-french-proofreader` | Préparer pour Safari un script local Grammalecte : H affiche les erreurs pendant 0,8 seconde, ciblage automatique de la phrase et aucune marque si aucune erreur n’est détectée | Distribué séparément |
+| `create-local-french-proofreader` | Préparer pour Safari un script local Grammalecte : H affiche les erreurs pendant 0,8 seconde, ciblage automatique de la phrase et aucune marque si aucune erreur n’est détectée | [Ouvrir le skill](create-local-french-proofreader/SKILL.md) |
 | `manage-project` | Piloter automatiquement chaque tâche demandée : préparation proportionnée, exécution, suivi et validation dans un projet nouveau ou existant | [Ouvrir le skill](manage-project/SKILL.md) |
 | `design-blender-web` | Concevoir et intégrer des pages premium avec rendus Blender, scènes 3D interactives ou expériences immersives via MCP, adaptées au mobile et aux performances | [Ouvrir le skill](design-blender-web/SKILL.md) |
 | `migrate-python-to-rust` | Auditer une infrastructure Python et migrer ses composants pertinents vers Rust, avec préservation des contrats, mesures de performance et adoption progressive | [Ouvrir le skill](migrate-python-to-rust/SKILL.md) |
@@ -49,9 +49,7 @@ Conserver aussi les sous-dossiers présents dans le skill : `agents`, `reference
 
 Copier directement les dossiers des skills sous `.agents/skills`, sans ajouter le dossier du dépôt comme niveau intermédiaire.
 
-### Copier les quinze skills de ce dépôt depuis le terminal sur macOS/Linux
-
-Le correcteur `create-local-french-proofreader` est distribué séparément.
+### Copier les seize skills de ce dépôt depuis le terminal sur macOS/Linux
 
 Depuis la racine du dépôt, adapter le chemin du projet cible avant d’exécuter ce bloc. `PROJECT_DIR` doit désigner un projet qui existe déjà. Le bloc ignore les dossiers déjà présents et ne les met pas à jour.
 
@@ -67,7 +65,7 @@ Depuis la racine du dépôt, adapter le chemin du projet cible avant d’exécut
     exit 1
   fi
 
-  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-printable-3d-model create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
+  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-printable-3d-model create-local-french-proofreader create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
     if [ ! -f "$SKILLS_SOURCE/$skill/SKILL.md" ]; then
       printf 'Skill source introuvable : %s\n' "$skill"
       exit 1
@@ -76,7 +74,7 @@ Depuis la racine du dépôt, adapter le chemin du projet cible avant d’exécut
 
   mkdir -p "$PROJECT_DIR/.agents/skills"
 
-  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-printable-3d-model create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
+  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-printable-3d-model create-local-french-proofreader create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
     destination="$PROJECT_DIR/.agents/skills/$skill"
     if [ -e "$destination" ] || [ -L "$destination" ]; then
       printf 'Déjà présent, conservé : %s\n' "$skill"
@@ -315,7 +313,7 @@ python3 .agents/skills/create-local-french-proofreader/scripts/build.py --downlo
 
 Importer `Local_French_Helper/v001/voltaire-local.user.js` dans Userscripts, ouvrir son popup une fois puis recharger la page. Le ciblage automatique s’appuie sur le bouton visible « Il n’y a pas de faute » pour isoler la phrase voisine. Un `--selector` vérifié peut le remplacer ; la sélection manuelle reste un recours sur les dispositions non reconnues. Le script inclut le portail et le domaine réel des exercices `apprentissage.appli3.projet-voltaire.fr`. Vérifier l’autorisation Userscripts sur ce dernier, garder une seule version activée et recharger après remplacement. Les dispositions ambiguës sont refusées ; les tests DOM ne prouvent pas à eux seuls le fonctionnement sur le site privé.
 
-Le moteur peut manquer certaines erreurs ou produire des faux positifs : l’absence de soulignement n’est pas une garantie grammaticale. Le skill distingue les tests du moteur, les fixtures DOM et le véritable test Safari/Projet Voltaire. Les instructions Safari fournies avec le correcteur précisent les étapes et les limites.
+Le moteur peut manquer certaines erreurs ou produire des faux positifs : l’absence de soulignement n’est pas une garantie grammaticale. Le skill distingue les tests du moteur, les fixtures DOM et le véritable test Safari/Projet Voltaire. Les [instructions Safari](create-local-french-proofreader/references/safari-installation.md) précisent les étapes et les limites.
 
 ### Application Windows/macOS
 
