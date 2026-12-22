@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative UX/UI Design"
+  short_description: "Create expressive interfaces with verified UX and accessibility"
+  default_prompt: "Use $design-professional-ui to design or improve this interface with a distinctive creative direction, clear user journeys, consistent components, and evidence-based accessibility checks."

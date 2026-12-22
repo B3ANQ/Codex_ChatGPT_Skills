@@ -1,0 +1,7 @@
+interface:
+  display_name: "GitHub · Tests automatiques et CI/CD"
+  short_description: "Tester chaque push et sécuriser les déploiements"
+  default_prompt: "Utilise $setup-github-ci-cd pour intégrer des tests CI fiables à mon projet et sécuriser ses déploiements."
+
+policy:
+  allow_implicit_invocation: true

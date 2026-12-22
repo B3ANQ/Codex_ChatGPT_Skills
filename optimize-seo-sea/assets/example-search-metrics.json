@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "notes": "Synthetic arithmetic example only: not actual account performance, a forecast or spending authorization.",
+  "records": [
+    {
+      "source": "google_ads",
+      "account_id": "synthetic-demo",
+      "channel": "sea",
+      "currency": "EUR",
+      "timezone": "Europe/Paris",
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-07",
+      "attribution_basis": "Synthetic disjoint campaign rows; click-date, primary purchase count/value, same attribution window/model.",
+      "record_id": "demo-brand",
+      "segment": "brand",
+      "metrics": {
+        "impressions": 1000,
+        "clicks": 100,
+        "cost": "50.00",
+        "conversions": "10",
+        "conversion_value": "500.00"
+      }
+    },
+    {
+      "source": "google_ads",
+      "account_id": "synthetic-demo",
+      "channel": "sea",
+      "currency": "EUR",
+      "timezone": "Europe/Paris",
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-07",
+      "attribution_basis": "Synthetic disjoint campaign rows; click-date, primary purchase count/value, same attribution window/model.",
+      "record_id": "demo-nonbrand",
+      "segment": "nonbrand",
+      "metrics": {
+        "impressions": 500,
+        "clicks": 50,
+        "cost": "150.00",
+        "conversions": "5",
+        "conversion_value": "450.00"
+      }
+    }
+  ]
+}

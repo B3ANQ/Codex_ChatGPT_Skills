@@ -1,0 +1,13 @@
+interface:
+  display_name: "TikTok Studio · Local / Blender + Buffer"
+  short_description: "Create TikTok videos with local models or Blender MCP"
+  default_prompt: "Use $create-tiktok-video-json to render professional 60–90 second TikTok videos locally from my PDF or brief, with realistic or cartoon visuals and natural narration; use Blender MCP when I request Blender 3D animation, then use the connected Buffer plugin for drafts or publishing when I request it."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "buffer"
+      description: "Buffer plugin for requested TikTok drafts, queueing, scheduling and publishing after local video production; not needed for local rendering."
+
+policy:
+  allow_implicit_invocation: true

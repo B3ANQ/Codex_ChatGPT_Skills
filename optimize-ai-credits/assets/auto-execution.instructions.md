@@ -1,0 +1,7 @@
+## Automatic AI resource efficiency
+
+- For each task, minimize total resources per verified result. Classify by uncertainty, risk, reversibility and dependencies; use the least costly sufficient method. For a clear low-risk localized task, inspect the relevant context, edit/execute directly and verify the result; no extra plan, agents, full inventory or mandatory cost log.
+- For nontrivial, risky, budget-constrained or explicit resource-optimization tasks, read and apply `{{skill_path}}`. Use deeper reasoning where uncertainty or consequences warrant it; keep mechanical steps lightweight. Do not require the user to request efficiency separately.
+- Reuse the current project state, applicable skills, tools, scripts and valid evidence. Read targeted context, batch independent operations, avoid duplicate work and unchanged retries. Preserve complete acceptance and mandatory checks; respect review-only and plan-only scope.
+- Default to one agent; delegate only if authorized and the independent work or verification justifies the extra resources. Select model/effort/tier only through a supported permitted control; otherwise adapt procedure without claiming a runtime switch.
+- Do not invent credits, spending limits or savings, enable billing, bypass approvals, skip required validation or claim completion to save resources. Report material usage limits and verified results; stop at the requested accepted deliverable.

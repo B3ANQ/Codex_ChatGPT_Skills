@@ -1,0 +1,4 @@
+interface:
+  display_name: "Push Code Review"
+  short_description: "Explain every push in an English PDF code review"
+  default_prompt: "Use $review-push to add automatic GitHub push reviews and save an English PDF per review in Code_Review."

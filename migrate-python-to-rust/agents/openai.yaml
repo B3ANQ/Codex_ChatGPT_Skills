@@ -1,0 +1,7 @@
+interface:
+  display_name: "Python → Rust · Migration & Performance"
+  short_description: "Auditer Python et migrer vers Rust avec gains mesurés"
+  default_prompt: "Utilise $migrate-python-to-rust pour auditer cette infrastructure Python, identifier ses goulots d’étranglement et migrer progressivement les composants pertinents vers Rust en préservant les contrats et en mesurant les résultats."
+
+policy:
+  allow_implicit_invocation: true

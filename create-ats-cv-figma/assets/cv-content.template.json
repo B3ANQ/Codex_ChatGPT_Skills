@@ -1,0 +1,7 @@
+{
+  "identity": {"name": "", "headline": "", "contacts": []},
+  "sections": [],
+  "photo": {"path": null, "include_in_design": true, "include_in_application": false},
+  "target": {"role": "", "language": "fr-FR", "job_description": null},
+  "review": {"unverified_fields": ["Provide actual candidate details and approved section content before final export."]}
+}

@@ -1,0 +1,837 @@
+{
+  "schema_version": "1.0",
+  "video_id": "la_ville_des_souvenirs",
+  "revision": 1,
+  "title": "La ville qui effaçait les souvenirs",
+  "language": "fr-FR",
+  "brief": {
+    "topic": "Une ville miniature alimentée par les souvenirs de ses habitants.",
+    "audience": "Public francophone amateur de récits fantastiques courts.",
+    "objective": "Raconter une fiction complète et inviter à partager un souvenir.",
+    "tone": "Mystérieux, sensible, puis chaleureux.",
+    "fiction": true
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "duration_frames": 2250,
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "creative": {
+    "visual_style": "Cinéma de papier miniature, textures artisanales, lumière douce, palette ivoire, turquoise, ambre et violet.",
+    "character_bible": [
+      "Voyageur adulte entièrement fictif, silhouette de papier, manteau turquoise constant, aucun visage réel."
+    ],
+    "global_continuity": "Même ville, tour violette et boîtes ivoire ; les souvenirs sont des rubans lumineux ambre.",
+    "voice_direction": "Voix synthétique originale en français, intime et articulée ; mesurer le TTS réel avant le montage final.",
+    "music_asset_id": "music_01",
+    "music_loop": false,
+    "music_gain_db": -22,
+    "caption_style": {
+      "font_family": "Inter",
+      "font_size_px": 56,
+      "text_color": "#FFFFFF",
+      "backing_color": "#101010",
+      "max_lines": 2,
+      "anchor": "lower_safe"
+    },
+    "safe_area_px": {
+      "top": 160,
+      "bottom": 340,
+      "left": 90,
+      "right": 180,
+      "preview_required": true
+    }
+  },
+  "provider": {
+    "name": null,
+    "model": null,
+    "adapter_status": "not_configured",
+    "notes": "Plan indépendant. Choisir les outils vidéo, voix et montage, vérifier leurs limites et adapter leurs payloads avant toute génération."
+  },
+  "assets": [
+    {
+      "asset_id": "visual_01",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Extreme close-up of a miniature paper memory box losing its sun drawing, warm light fading. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": []
+    },
+    {
+      "asset_id": "visual_02",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Wide paper city at midnight, rows of lit windows slowly turning blank ivory. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_03",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Macro montage of a paper flower, musical note and faceless silhouette becoming translucent. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_04",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Adult paper traveler in a teal coat lifts a blue floorboard above neatly stored memory boxes. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_05",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. A tiny sun-marked box projects abstract warm sound-wave ribbons, no written text. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_06",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Traveler climbs a spiral paper staircase toward the violet clock tower. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_07",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Inside the tower, a handmade brass-paper machine turns glowing ribbons into streetlight. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_08",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. An empty chair beside the machine, one unmarked ivory box on its cushion. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_09",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. The open box unfolds into an older paper city with dark lamps and warm windows. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_10",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Neighbors share glowing abstract story ribbons between open windows, gentle movement. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_11",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Traveler studies the silent machine, empty streets reflected in brass paper. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_12",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. A warm ribbon flows from the traveler toward one window, teal and amber return. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_13",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Story ribbons connect multiple windows; the machine slows and rests without destruction. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_14",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Morning wide shot, neighbors gather, empty sun box in foreground, city glowing warmly. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_15",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 handcrafted stop-motion paper miniature. Close-up of the now open sun box, a blank paper card awaiting a story, no generated text. Consistent teal, ivory, amber and violet palette; stable geometry; cinematic soft light; no captions or logos.",
+      "negative_prompt": "illegible lettering, subtitles, logos, watermarks, extra limbs, flicker, changing costume, warped buildings",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "music_01",
+      "kind": "audio",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Original instrumental music, 75 seconds, intimate felt piano and soft paper-like textures, subtle tension evolving to warmth, no vocals, leave space for narration.",
+      "negative_prompt": "vocals, recognizable melodies, sudden loud transients",
+      "location": null,
+      "duration_frames": 2250,
+      "reference_ids": []
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "start_frame": 0,
+      "duration_frames": 150,
+      "beat": "hook",
+      "visual_asset_id": "visual_01",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Cette ville efface un souvenir chaque nuit. Ce soir, elle a choisi le mien.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 0,
+          "end_frame": 75,
+          "text": "Cette ville efface un souvenir chaque nuit."
+        },
+        {
+          "start_frame": 75,
+          "end_frame": 150,
+          "text": "Ce soir, elle a choisi le mien."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_02",
+      "start_frame": 150,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_02",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "À minuit, les fenêtres deviennent blanches. Les habitants oublient alors une petite chose.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 150,
+          "end_frame": 225,
+          "text": "À minuit, les fenêtres deviennent blanches. Les"
+        },
+        {
+          "start_frame": 225,
+          "end_frame": 300,
+          "text": "habitants oublient alors une petite chose."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_03",
+      "start_frame": 300,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_03",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Un parfum, une chanson, parfois un visage. Personne ne sait qui fait le choix.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 300,
+          "end_frame": 375,
+          "text": "Un parfum, une chanson, parfois un visage."
+        },
+        {
+          "start_frame": 375,
+          "end_frame": 450,
+          "text": "Personne ne sait qui fait le choix."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_04",
+      "start_frame": 450,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_04",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Moi, je gardais mes souvenirs dans des boîtes, cachées sous le plancher bleu.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 450,
+          "end_frame": 525,
+          "text": "Moi, je gardais mes souvenirs dans des"
+        },
+        {
+          "start_frame": 525,
+          "end_frame": 600,
+          "text": "boîtes, cachées sous le plancher bleu."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_05",
+      "start_frame": 600,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_05",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Chaque boîte portait un dessin. Celle du soleil contenait le rire de ma sœur.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 600,
+          "end_frame": 675,
+          "text": "Chaque boîte portait un dessin. Celle du"
+        },
+        {
+          "start_frame": 675,
+          "end_frame": 750,
+          "text": "soleil contenait le rire de ma sœur."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_06",
+      "start_frame": 750,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_06",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Cette nuit, son dessin disparaissait. Alors, je suis parti chercher le gardien des horloges.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 750,
+          "end_frame": 825,
+          "text": "Cette nuit, son dessin disparaissait. Alors, je"
+        },
+        {
+          "start_frame": 825,
+          "end_frame": 900,
+          "text": "suis parti chercher le gardien des horloges."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_07",
+      "start_frame": 900,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_07",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Au sommet de la tour, une machine avalait nos souvenirs pour éclairer les rues.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 900,
+          "end_frame": 975,
+          "text": "Au sommet de la tour, une machine"
+        },
+        {
+          "start_frame": 975,
+          "end_frame": 1050,
+          "text": "avalait nos souvenirs pour éclairer les rues."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_08",
+      "start_frame": 1050,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_08",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Le gardien était absent. Sur son fauteuil reposait seulement une boîte sans aucun dessin.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1050,
+          "end_frame": 1125,
+          "text": "Le gardien était absent. Sur son fauteuil"
+        },
+        {
+          "start_frame": 1125,
+          "end_frame": 1200,
+          "text": "reposait seulement une boîte sans aucun dessin."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_09",
+      "start_frame": 1200,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_09",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Je l’ai ouverte. À l’intérieur, une lumière dessinait cette ville avant les lampadaires.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1200,
+          "end_frame": 1275,
+          "text": "Je l’ai ouverte. À l’intérieur, une lumière"
+        },
+        {
+          "start_frame": 1275,
+          "end_frame": 1350,
+          "text": "dessinait cette ville avant les lampadaires."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "start_frame": 1350,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_10",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Les habitants se racontaient leurs histoires. Chaque fenêtre brillait quand quelqu’un prenait la parole.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1350,
+          "end_frame": 1425,
+          "text": "Les habitants se racontaient leurs histoires. Chaque"
+        },
+        {
+          "start_frame": 1425,
+          "end_frame": 1500,
+          "text": "fenêtre brillait quand quelqu’un prenait la parole."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "start_frame": 1500,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_11",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "J’ai compris : la machine avait remplacé les voix. Nous avions cessé de nous écouter.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1500,
+          "end_frame": 1575,
+          "text": "J’ai compris : la machine avait remplacé les"
+        },
+        {
+          "start_frame": 1575,
+          "end_frame": 1650,
+          "text": "voix. Nous avions cessé de nous écouter."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "start_frame": 1650,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_12",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "J’ai raconté le rire de ma sœur. Une première fenêtre a retrouvé ses couleurs.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1650,
+          "end_frame": 1725,
+          "text": "J’ai raconté le rire de ma sœur."
+        },
+        {
+          "start_frame": 1725,
+          "end_frame": 1800,
+          "text": "Une première fenêtre a retrouvé ses couleurs."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "start_frame": 1800,
+      "duration_frames": 150,
+      "beat": "payoff",
+      "visual_asset_id": "visual_13",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Puis une voix m’a répondu. Une autre a suivi. La machine s’est arrêtée.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1800,
+          "end_frame": 1875,
+          "text": "Puis une voix m’a répondu. Une autre"
+        },
+        {
+          "start_frame": 1875,
+          "end_frame": 1950,
+          "text": "a suivi. La machine s’est arrêtée."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "start_frame": 1950,
+      "duration_frames": 150,
+      "beat": "payoff",
+      "visual_asset_id": "visual_14",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Au matin, ma boîte était vide. Mais toute la rue connaissait désormais son rire.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1950,
+          "end_frame": 2025,
+          "text": "Au matin, ma boîte était vide. Mais"
+        },
+        {
+          "start_frame": 2025,
+          "end_frame": 2100,
+          "text": "toute la rue connaissait désormais son rire."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_15",
+      "start_frame": 2100,
+      "duration_frames": 150,
+      "beat": "cta",
+      "visual_asset_id": "visual_15",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Slow controlled push or lateral drift; reveal the described action within five seconds.",
+      "continuity_notes": "Same handmade city; adult traveler keeps teal coat; warm memories use amber ribbons, never literal generated lettering.",
+      "voiceover": {
+        "text": "Et toi, quel souvenir raconterais-tu pour qu’il ne disparaisse jamais ? Écris-le en quelques mots.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 2100,
+          "end_frame": 2175,
+          "text": "Et toi, quel souvenir raconterais-tu pour qu’il ne"
+        },
+        {
+          "start_frame": 2175,
+          "end_frame": 2250,
+          "text": "disparaisse jamais ? Écris-le en quelques mots."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "fade_to_black",
+        "duration_frames": 15
+      }
+    }
+  ],
+  "publication": {
+    "caption": "Une ville oubliait chaque nuit… jusqu’à ce que quelqu’un raconte une histoire. Fiction créée avec l’IA.",
+    "hashtags": [
+      "#HistoireCourte",
+      "#Fiction",
+      "#VideoIA"
+    ],
+    "ai_disclosure": {
+      "apply_label": true,
+      "status": "pending",
+      "note": "Appliquer la mention IA lors de la publication et vérifier les consignes TikTok en vigueur."
+    },
+    "rights_notes": "Script fictif original. Assets non générés ; vérifier les licences des fournisseurs et de la voix avant de valider les droits.",
+    "sources": []
+  },
+  "production": {
+    "stage": "planned",
+    "rendered_file": null,
+    "actual_duration_frames": null,
+    "checks": [
+      {
+        "name": "duration",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "visual_quality",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "audio_sync",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "caption_legibility",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "rights",
+        "status": "pending",
+        "evidence": ""
+      }
+    ]
+  }
+}

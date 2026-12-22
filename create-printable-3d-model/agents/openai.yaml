@@ -1,0 +1,4 @@
+interface:
+  display_name: "Print-Ready 3D Models"
+  short_description: "Design dimensioned, parametric models for 3D printing"
+  default_prompt: "Use $create-printable-3d-model to create an editable 3D model for printing, confirm critical dimensions and the printer/material profile, export actual printable geometry, and report dimensional and mesh checks with any remaining calibration or slicing work."

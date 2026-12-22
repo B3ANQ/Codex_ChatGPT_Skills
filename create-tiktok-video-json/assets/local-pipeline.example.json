@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "external_network_allowed": false,
+  "stages": [
+    {
+      "stage_id": "voice",
+      "depends_on": [],
+      "argv": null,
+      "required_files": [],
+      "outputs": [
+        "narration.wav",
+        "voice-report.json"
+      ]
+    },
+    {
+      "stage_id": "alignment",
+      "depends_on": [
+        "voice"
+      ],
+      "argv": null,
+      "required_files": [],
+      "outputs": [
+        "aligned-video.json",
+        "captions.srt"
+      ]
+    },
+    {
+      "stage_id": "visuals",
+      "depends_on": [
+        "voice",
+        "alignment"
+      ],
+      "argv": null,
+      "required_files": [],
+      "outputs": [
+        "media-manifest.json"
+      ]
+    },
+    {
+      "stage_id": "assembly",
+      "depends_on": [
+        "voice",
+        "visuals",
+        "alignment"
+      ],
+      "argv": null,
+      "required_files": [],
+      "outputs": [
+        "video.mp4",
+        "render-receipt.json"
+      ]
+    },
+    {
+      "stage_id": "verification",
+      "depends_on": [
+        "assembly"
+      ],
+      "argv": null,
+      "required_files": [],
+      "outputs": [
+        "quality-report.json"
+      ]
+    }
+  ]
+}

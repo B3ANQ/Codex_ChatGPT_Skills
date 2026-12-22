@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows & macOS App Distribution"
+  short_description: "Package, sign and verify Windows and macOS app downloads"
+  default_prompt: "Use $distribute-trusted-app to prepare this project for direct website downloads on Windows and macOS, with appropriate installers, official signing and notarization, secure updates, and artifact-specific verification."

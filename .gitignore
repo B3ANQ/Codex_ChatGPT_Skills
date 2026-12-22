@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local model caches, virtual environments and generated media
+create-tiktok-video-json/.runtime/
+TikTok_Videos/

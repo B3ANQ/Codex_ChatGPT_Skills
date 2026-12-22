@@ -1,0 +1,10 @@
+interface:
+  display_name: "Professional ATS CV in Figma"
+  short_description: "Design editable CVs with photos and checked ATS exports"
+  default_prompt: "Use $create-ats-cv-figma with the connected Figma plugin to create or edit my CV directly in Figma Design, with native editable text, a photo area, truthful content tailored to the role, and a checked single-column ATS application export."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "figma"
+      description: "Required Figma plugin for creating and editing the native Figma Design CV and returning its editable file link."

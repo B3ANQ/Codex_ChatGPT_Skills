@@ -1,0 +1,931 @@
+{
+  "schema_version": "1.0",
+  "video_id": "bureau_trois_gestes",
+  "revision": 1,
+  "title": "Un bureau utilisable, sans tout racheter",
+  "language": "fr-FR",
+  "brief": {
+    "topic": "Démonstration visuelle de trois gestes simples pour dégager un bureau.",
+    "audience": "Francophones qui travaillent sur un petit bureau encombré.",
+    "objective": "Expliquer une méthode concrète et donner envie de sauvegarder la vidéo.",
+    "tone": "Direct, chaleureux et légèrement complice, sans sermon.",
+    "fiction": false
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "duration_frames": 2250,
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "creative": {
+    "visual_style": "Prises de vue photoréalistes, lumière de fenêtre, matières naturelles, un même bureau et des mains adultes cohérentes. Aucun rendu vectoriel.",
+    "character_bible": [
+      "Même adulte fictif en chemise bleu clair ; seules les mains et les avant-bras sont nécessaires.",
+      "Même bureau en bois clair, tasse blanche, carnet bleu, téléphone noir et lampe blanche."
+    ],
+    "global_continuity": "Conserver la position de la lampe, du bureau et de la fenêtre. Montrer les actions de rangement sans téléportation des objets. Comparaison avant/après cadrée de la même façon.",
+    "voice_direction": "Voix française conversationnelle au rendu naturel, souriante sans surjouer, débit confortable, variations d’intention et respirations aux fins de pensée. Produire des paragraphes liés, jamais un TTS différent par sous-titre. Ne pas prétendre à un véritable acteur si la voix est synthétique.",
+    "music_asset_id": "music_01",
+    "music_loop": false,
+    "music_gain_db": -22,
+    "caption_style": {
+      "font_family": "Inter",
+      "font_size_px": 56,
+      "text_color": "#FFFFFF",
+      "backing_color": "#101010",
+      "max_lines": 2,
+      "anchor": "lower_safe"
+    },
+    "safe_area_px": {
+      "top": 160,
+      "bottom": 340,
+      "left": 90,
+      "right": 180,
+      "preview_required": true
+    }
+  },
+  "provider": {
+    "name": null,
+    "model": null,
+    "adapter_status": "not_configured",
+    "notes": "Production locale uniquement : moteur vidéo photoréaliste et TTS neuronal installés, poids déjà disponibles, assemblage local. Exemple de plan, aucun média généré. Ne jamais appeler une API cloud ni remplacer ce rendu par le prototype vectoriel."
+  },
+  "assets": [
+    {
+      "asset_id": "visual_01",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Close-up: an adult hand removes an unused white mug blocking a blue notebook; begin mid-action on a cluttered light-wood desk. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": []
+    },
+    {
+      "asset_id": "visual_02",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Overhead medium shot of the same mug, loose cable and notebook; hand briefly points to each item without adding anything. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_03",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Adult hand keeps the blue notebook and a pen within the central working area; restrained real-time action. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_04",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Hand places the unused mug and spare items on a nearby shelf; show a plausible continuous movement. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_05",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Close-up of the notebook opening flat in the now-clear area; same lamp and window in background. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_06",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Overhead: the adult deliberately selects a spot for small frequently used items on the right side. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_07",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Close-up of a plain shallow bowl already on the shelf moved onto the desk; no brand or shopping imagery. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_08",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Hands place keys into the bowl and route a cable along the rear edge; natural finger anatomy. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_09",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Detail shot of an overfilled plain box; hand pauses before dropping a cable and instead returns it to its assigned spot. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_10",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Gentle medium shot near departure: hand restores a pen to the notebook edge with calm purposeful pacing. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_11",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Close the notebook, place the cable neatly and leave a single needed item prepared for next time. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_12",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Wide shot of the same lived-in desk with realistic everyday wear and retained personal items; no sterile showroom transformation. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_13",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Repeat the original camera angle and focal length, revealing the now-open usable notebook; actual same layout continuity. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_14",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Three brief meaningful actions in one restrained shot: select notebook, place keys, restore pen; do not generate readable words. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "visual_15",
+      "kind": "video",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Vertical 9:16 photorealistic practical demonstration, soft window lighting, natural skin and material texture. Comfortable overhead final shot with the clear work area and adult hand resting briefly near the notebook; leave clean space for captions. Same light blue sleeve, light wood desk, white lamp, blue notebook, black phone. No generated typography, no impossible transformations.",
+      "negative_prompt": "plastic skin, malformed hands, extra fingers, object teleportation, changing room layout, illegible text, logos, flicker, watermarks",
+      "location": null,
+      "duration_frames": 150,
+      "reference_ids": [
+        "visual_01"
+      ]
+    },
+    {
+      "asset_id": "music_01",
+      "kind": "audio",
+      "source": "generated",
+      "status": "planned",
+      "rights_status": "needs_clearance",
+      "generation_prompt": "Original understated warm instrumental bed, no lyrics, no imitation of an identifiable song or performer. Leave space for conversational French narration.",
+      "negative_prompt": "vocals, recognizable melodies, sudden loud transients",
+      "location": null,
+      "duration_frames": 2250,
+      "reference_ids": []
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "start_frame": 0,
+      "duration_frames": 150,
+      "beat": "hook",
+      "visual_asset_id": "visual_01",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Ton bureau déborde ? Ne commence pas par acheter une boîte.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 0,
+          "end_frame": 75,
+          "text": "Ton bureau déborde ? Ne"
+        },
+        {
+          "start_frame": 75,
+          "end_frame": 150,
+          "text": "commence pas par acheter une boîte."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_02",
+      "start_frame": 150,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_02",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Tasse, câble, carnet : lesquels te servent vraiment pour la tâche en cours ?",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 150,
+          "end_frame": 225,
+          "text": "Tasse, câble, carnet : lesquels te servent"
+        },
+        {
+          "start_frame": 225,
+          "end_frame": 300,
+          "text": "vraiment pour la tâche en cours ?"
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_03",
+      "start_frame": 300,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_03",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Premier geste : garde devant toi uniquement ce dont tu as besoin maintenant.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 300,
+          "end_frame": 375,
+          "text": "Premier geste : garde devant toi"
+        },
+        {
+          "start_frame": 375,
+          "end_frame": 450,
+          "text": "uniquement ce dont tu as besoin maintenant."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_04",
+      "start_frame": 450,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_04",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Le reste peut attendre sur l’étagère. Tu ne jettes rien, tu choisis.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 450,
+          "end_frame": 525,
+          "text": "Le reste peut attendre sur l’étagère."
+        },
+        {
+          "start_frame": 525,
+          "end_frame": 600,
+          "text": "Tu ne jettes rien, tu choisis."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_05",
+      "start_frame": 600,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_05",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Regarde : ton carnet peut enfin rester ouvert sans pousser tous les autres objets.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 600,
+          "end_frame": 675,
+          "text": "Regarde : ton carnet peut enfin rester"
+        },
+        {
+          "start_frame": 675,
+          "end_frame": 750,
+          "text": "ouvert sans pousser tous les autres objets."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_06",
+      "start_frame": 750,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_06",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Deuxième geste : attribue une place précise aux petits objets que tu utilises souvent.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 750,
+          "end_frame": 825,
+          "text": "Deuxième geste : attribue une place précise"
+        },
+        {
+          "start_frame": 825,
+          "end_frame": 900,
+          "text": "aux petits objets que tu utilises souvent."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_07",
+      "start_frame": 900,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_07",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Une coupelle déjà chez toi suffit. Aucun nouvel accessoire n’est nécessaire ici.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 900,
+          "end_frame": 975,
+          "text": "Une coupelle déjà chez toi suffit."
+        },
+        {
+          "start_frame": 975,
+          "end_frame": 1050,
+          "text": "Aucun nouvel accessoire n’est nécessaire ici."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_08",
+      "start_frame": 1050,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_08",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Pose les clés dedans, puis fais passer le câble le long du bord.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1050,
+          "end_frame": 1125,
+          "text": "Pose les clés dedans, puis fais"
+        },
+        {
+          "start_frame": 1125,
+          "end_frame": 1200,
+          "text": "passer le câble le long du bord."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_09",
+      "start_frame": 1200,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_09",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Évite simplement cette boîte où tout disparaît et finit par se mélanger.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1200,
+          "end_frame": 1275,
+          "text": "Évite simplement cette boîte où tout"
+        },
+        {
+          "start_frame": 1275,
+          "end_frame": 1350,
+          "text": "disparaît et finit par se mélanger."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_10",
+      "start_frame": 1350,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_10",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Troisième geste : avant de partir, remets chaque objet à sa place prévue.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1350,
+          "end_frame": 1425,
+          "text": "Troisième geste : avant de partir,"
+        },
+        {
+          "start_frame": 1425,
+          "end_frame": 1500,
+          "text": "remets chaque objet à sa place prévue."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_11",
+      "start_frame": 1500,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_11",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Ferme le carnet et prépare seulement ce qui servira au prochain départ.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1500,
+          "end_frame": 1575,
+          "text": "Ferme le carnet et prépare seulement"
+        },
+        {
+          "start_frame": 1575,
+          "end_frame": 1650,
+          "text": "ce qui servira au prochain départ."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_12",
+      "start_frame": 1650,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_12",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Tes affaires restent là. Ce n’est pas un catalogue, c’est ton espace.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1650,
+          "end_frame": 1725,
+          "text": "Tes affaires restent là. Ce n’est"
+        },
+        {
+          "start_frame": 1725,
+          "end_frame": 1800,
+          "text": "pas un catalogue, c’est ton espace."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_13",
+      "start_frame": 1800,
+      "duration_frames": 150,
+      "beat": "payoff",
+      "visual_asset_id": "visual_13",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Même cadrage : avant, le carnet était coincé. Maintenant, tu peux vraiment l’utiliser.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1800,
+          "end_frame": 1875,
+          "text": "Même cadrage : avant, le carnet"
+        },
+        {
+          "start_frame": 1875,
+          "end_frame": 1950,
+          "text": "était coincé. Maintenant, tu peux vraiment l’utiliser."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_14",
+      "start_frame": 1950,
+      "duration_frames": 150,
+      "beat": "development",
+      "visual_asset_id": "visual_14",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Choisir, placer, remettre. Trois gestes, à adapter à la taille de ton bureau.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 1950,
+          "end_frame": 2025,
+          "text": "Choisir, placer, remettre. Trois gestes, à"
+        },
+        {
+          "start_frame": 2025,
+          "end_frame": 2100,
+          "text": "adapter à la taille de ton bureau."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "cut",
+        "duration_frames": 0
+      }
+    },
+    {
+      "scene_id": "scene_15",
+      "start_frame": 2100,
+      "duration_frames": 150,
+      "beat": "cta",
+      "visual_asset_id": "visual_15",
+      "trim_start_frame": 0,
+      "playback": "normal",
+      "camera_and_motion": "Live-action style camera, restrained motion, plausible hands and physics. Match the shot description and maintain desk continuity.",
+      "continuity_notes": "Même décor et mêmes objets. Vérifier l’état du bureau et des accessoires au raccord.",
+      "voiceover": {
+        "text": "Sauvegarde ces trois gestes. Au prochain rangement, libère seulement une petite zone.",
+        "audio_asset_id": null,
+        "estimated_duration_frames": 145,
+        "timing_status": "estimated"
+      },
+      "captions": [
+        {
+          "start_frame": 2100,
+          "end_frame": 2175,
+          "text": "Sauvegarde ces trois gestes. Au prochain"
+        },
+        {
+          "start_frame": 2175,
+          "end_frame": 2250,
+          "text": "rangement, libère seulement une petite zone."
+        }
+      ],
+      "overlays": [],
+      "transition_out": {
+        "type": "fade_to_black",
+        "duration_frames": 15
+      }
+    }
+  ],
+  "publication": {
+    "caption": "Choisir, placer, remettre : trois gestes à adapter à ton bureau.",
+    "hashtags": [
+      "#Organisation",
+      "#Bureau",
+      "#ConseilsPratiques"
+    ],
+    "ai_disclosure": {
+      "apply_label": true,
+      "status": "pending",
+      "note": "Appliquer la mention IA lors de la publication et vérifier les consignes TikTok en vigueur."
+    },
+    "rights_notes": "Démonstration mise en scène ; aucune statistique, témoignage client ou performance prouvée n’est revendiquée. Vérifier les droits des médias et appliquer la divulgation IA appropriée lors d’une publication autorisée.",
+    "sources": []
+  },
+  "production": {
+    "stage": "planned",
+    "rendered_file": null,
+    "actual_duration_frames": null,
+    "checks": [
+      {
+        "name": "duration",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "visual_quality",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "audio_sync",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "caption_legibility",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "rights",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "voice_naturalness",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "visual_realism",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "hook_payoff",
+        "status": "pending",
+        "evidence": ""
+      },
+      {
+        "name": "brand_and_claims",
+        "status": "pending",
+        "evidence": ""
+      }
+    ]
+  },
+  "professional_production": {
+    "content_style": "educational",
+    "visual_mode": "photorealistic",
+    "generation_route": "local",
+    "auto_render": true,
+    "allow_quality_downgrade": false,
+    "audience_insight": "La personne veut un espace utilisable sans achat ni rangement interminable.",
+    "value_proposition": "Trois gestes visibles pour réorganiser une petite zone avec ce que l’on possède déjà.",
+    "voice": {
+      "source": "natural_neural_tts",
+      "performance_direction": "Voix française conversationnelle au rendu naturel, souriante sans surjouer, débit confortable, variations d’intention et respirations aux fins de pensée. Produire des paragraphes liés, jamais un TTS différent par sous-titre. Ne pas prétendre à un véritable acteur si la voix est synthétique.",
+      "provider": null,
+      "model": null,
+      "voice_id": null
+    },
+    "hook_variants": [
+      {
+        "hook_id": "anti_achat",
+        "spoken_line": "Ton bureau déborde ? Ne commence pas par acheter une boîte.",
+        "opening_visual": "Close-up: an adult hand removes an unused white mug blocking a blue notebook; begin mid-action on a cluttered light-wood desk.",
+        "why_relevant": "Contredit une solution intuitive tout en montrant immédiatement le problème."
+      },
+      {
+        "hook_id": "preuve_visuelle",
+        "spoken_line": "Ce carnet ne pouvait même plus s’ouvrir. Voilà ce que j’ai déplacé.",
+        "opening_visual": "Même cadrage avant/après avec le carnet bloqué puis ouvert.",
+        "why_relevant": "Promet une démonstration observable, sans chiffre inventé."
+      },
+      {
+        "hook_id": "petit_effort",
+        "spoken_line": "Pas besoin de tout ranger : commence par cette petite zone.",
+        "opening_visual": "Une main dégage seulement la zone du carnet.",
+        "why_relevant": "Réduit l’effort perçu avec une action compréhensible."
+      }
+    ],
+    "selected_hook_id": "anti_achat",
+    "promise": "Montrer trois gestes reproductibles, sans nouvel accessoire obligatoire.",
+    "payoff_scene_id": "scene_13",
+    "retention_beats": [
+      {
+        "scene_id": "scene_03",
+        "mechanism": "demonstration",
+        "new_value": "Distinguer ce qui sert maintenant du reste."
+      },
+      {
+        "scene_id": "scene_07",
+        "mechanism": "concrete_alternative",
+        "new_value": "Réutiliser une coupelle existante au lieu de vendre un accessoire."
+      },
+      {
+        "scene_id": "scene_09",
+        "mechanism": "objection",
+        "new_value": "Éviter de transformer une boîte en nouveau mélange."
+      },
+      {
+        "scene_id": "scene_13",
+        "mechanism": "visible_payoff",
+        "new_value": "Montrer le carnet utilisable dans le cadrage d’origine."
+      }
+    ],
+    "cta": {
+      "action": "save",
+      "text": "Sauvegarde ces trois gestes.",
+      "scene_id": "scene_15"
+    },
+    "measurement": {
+      "primary_metric": "saves",
+      "hypothesis": "Une démonstration concrète et sans achat peut donner envie de réutiliser la méthode.",
+      "next_test_variable": "Tester seulement l’ouverture anti-achat contre l’ouverture par preuve visuelle, en gardant le corps identique."
+    },
+    "max_quality_passes": 2,
+    "external_network_allowed": false
+  }
+}

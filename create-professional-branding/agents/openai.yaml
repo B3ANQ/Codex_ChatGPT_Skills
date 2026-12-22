@@ -1,0 +1,10 @@
+interface:
+  display_name: "Professional Branding Studio"
+  short_description: "Build distinctive brands, logos and software identities"
+  default_prompt: "Use $create-professional-branding to create or refine a professional brand identity for my business or software, including positioning, an original logo, typography, colors, real application mockups and a reusable brand guide, using Figma when useful."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "figma"
+      description: "Optional Figma design and vector tools for editable branding boards, logos, styles and application mockups; required when a Figma source is requested."

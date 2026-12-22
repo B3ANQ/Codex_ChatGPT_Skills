@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web Premium 3D · Blender"
+  short_description: "Créer des sites premium en 3D avec le MCP Blender"
+  default_prompt: "Utilise $design-blender-web pour concevoir et intégrer une expérience web premium avec des rendus ou scènes 3D créés via le MCP Blender, adaptée au mobile et aux performances du projet."
+
+policy:
+  allow_implicit_invocation: true

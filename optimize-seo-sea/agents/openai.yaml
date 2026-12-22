@@ -1,0 +1,7 @@
+interface:
+  display_name: "SEO & SEA · Acquisition et Rentabilité"
+  short_description: "Optimiser SEO, campagnes Search et conversions mesurées"
+  default_prompt: "Utilise $optimize-seo-sea pour auditer ce projet, prioriser et appliquer les optimisations SEO/SEA autorisées, fiabiliser les conversions et mesurer les résultats selon les objectifs et budgets réels."
+
+policy:
+  allow_implicit_invocation: true

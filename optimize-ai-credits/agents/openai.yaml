@@ -1,0 +1,7 @@
+interface:
+  display_name: "IA · Qualité et économie de crédits"
+  short_description: "Adapter réflexion, exécution et crédits à chaque tâche"
+  default_prompt: "Utilise $optimize-ai-credits pour exécuter mes tâches efficacement sans sacrifier la qualité."
+
+policy:
+  allow_implicit_invocation: true

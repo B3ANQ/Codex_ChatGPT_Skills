@@ -1,0 +1,25 @@
+{
+  "brand_name": "",
+  "colors": {
+    "ink": "#172B4D",
+    "paper": "#FFFFFF",
+    "accent": "#3366FF"
+  },
+  "contrast_pairs": [
+    {
+      "foreground": "ink",
+      "background": "paper",
+      "usage": "body_text"
+    }
+  ],
+  "fonts": [],
+  "exports": [],
+  "sources": {
+    "figma": null
+  },
+  "review": {
+    "pending": [
+      "Replace example tokens with the actual identity, document fonts/licenses, add real exports and review the artwork."
+    ]
+  }
+}

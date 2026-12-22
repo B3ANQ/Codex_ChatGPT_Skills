@@ -1,0 +1,7 @@
+interface:
+  display_name: "Chef de projet"
+  short_description: "Pilotage automatique des tâches, du plan à la validation"
+  default_prompt: "Utilise $manage-project pour examiner ce projet, établir les priorités et piloter son exécution jusqu’à la validation des livrables."
+
+policy:
+  allow_implicit_invocation: true

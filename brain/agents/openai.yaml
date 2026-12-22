@@ -1,0 +1,7 @@
+interface:
+  display_name: "Brain · Mémoire de projet persistante"
+  short_description: "Reprendre le travail sans réanalyser tout le projet"
+  default_prompt: "Utilise $brain pour reprendre ce projet depuis son dernier état vérifié et mémoriser les prochaines étapes."
+
+policy:
+  allow_implicit_invocation: true

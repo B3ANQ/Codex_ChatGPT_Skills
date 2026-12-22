@@ -1,0 +1,5 @@
+# Direct libraries only. Python 3.10–3.13; Python 3.12 recommended.
+kokoro-onnx==0.6.1
+numpy>=2.0.2,<3
+Pillow>=11,<13
+imageio-ffmpeg>=0.6,<0.7

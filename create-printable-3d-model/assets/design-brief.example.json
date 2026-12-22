@@ -1,0 +1,36 @@
+{
+  "part_id": "mounting_plate",
+  "revision": 1,
+  "units": "mm",
+  "purpose": "Example two-hole mounting plate; replace for the actual part",
+  "coordinate_system": "X length, Y width, Z thickness; origin at lower-left bottom corner",
+  "dimension_requirements": [
+    {"name": "length", "nominal_mm": 40, "source": "example", "critical": true},
+    {"name": "width", "nominal_mm": 20, "source": "example", "critical": true},
+    {"name": "thickness", "nominal_mm": 3, "source": "example", "critical": true},
+    {"name": "hole_center_pitch", "nominal_mm": 24, "source": "example", "critical": true},
+    {"name": "screw_nominal_diameter", "nominal_mm": 4, "source": "example", "critical": true}
+  ],
+  "fit": {
+    "type": "screw_clearance",
+    "diametral_clearance_mm": 0.4,
+    "modeled_hole_diameter_mm": 4.4,
+    "physical_acceptance_tolerance_mm": null,
+    "calibration_status": "not_printed",
+    "note": "Illustrative diameter increase; confirm with the real screw, printer, material and coupon."
+  },
+  "manufacturing": {
+    "process": "FDM",
+    "printer_model": null,
+    "build_volume_mm": null,
+    "material": null,
+    "nozzle_diameter_mm": null,
+    "extrusion_width_mm": null,
+    "layer_height_mm": null,
+    "orientation": "Plate bottom face on bed, holes along Z",
+    "compensation": "No shrinkage or hole compensation applied yet"
+  },
+  "loads_and_environment": {"loads": null, "temperature_c": null, "exposure": null},
+  "status": "example_only_not_validated_for_a_printer",
+  "pending": ["Confirm dimensions and fit", "Select actual process profile", "Export and measure geometry", "Inspect sliced layers", "Print and measure fit coupon"]
+}

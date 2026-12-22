@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Security Audit"
+  short_description: "Audit admin access, secrets, databases and accounts"
+  default_prompt: "Use $audit-project-security to audit this project with available security plugins, covering admin authorization, secrets, database access and customer accounts, and report evidence and untested areas in English."
