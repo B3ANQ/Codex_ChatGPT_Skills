@@ -13,10 +13,10 @@ Chaque skill peut être ajouté **au démarrage d’un projet ou à n’importe 
 | `design-professional-ui` | Concevoir ou améliorer une interface professionnelle en conciliant UX, accessibilité et créativité | [Ouvrir le skill](design-professional-ui/SKILL.md) |
 | `distribute-trusted-app` | Préparer des applications Windows/macOS téléchargeables depuis un site, avec signature et notarisation adaptées | [Ouvrir le skill](distribute-trusted-app/SKILL.md) |
 | `create-tiktok-video-json` | Créer des vidéos TikTok de 60 à 90 secondes avec modèles locaux ou Blender MCP, puis gérer les brouillons, la file et la programmation avec Buffer sur demande | [Ouvrir le skill](create-tiktok-video-json/SKILL.md) |
-| `create-printable-3d-model` | Créer des modèles 3D paramétriques et cotés pour l’impression : dimensions, jeux d’assemblage, orientation, exports et contrôles STL | [Dossier local parent](../create-printable-3d-model/SKILL.md) |
+| `create-printable-3d-model` | Créer des modèles 3D paramétriques et cotés pour l’impression : dimensions, jeux d’assemblage, orientation, exports et contrôles STL | [Ouvrir le skill](create-printable-3d-model/SKILL.md) |
 | `create-ats-cv-figma` | Créer ou améliorer un CV Figma professionnel avec espace photo, variante ATS et contrôle du PDF exporté | [Ouvrir le skill](create-ats-cv-figma/SKILL.md) |
 | `create-professional-branding` | Concevoir une identité de marque professionnelle : positionnement, logo, couleurs, typographies, charte et déclinaisons, avec Figma si utile | [Ouvrir le skill](create-professional-branding/SKILL.md) |
-| `create-local-french-proofreader` | Préparer pour Safari un script local Grammalecte : H affiche les erreurs pendant 0,8 seconde, ciblage automatique de la phrase et aucune marque si aucune erreur n’est détectée | [Dossier local parent](../create-local-french-proofreader/SKILL.md) |
+| `create-local-french-proofreader` | Préparer pour Safari un script local Grammalecte : H affiche les erreurs pendant 0,8 seconde, ciblage automatique de la phrase et aucune marque si aucune erreur n’est détectée | Distribué séparément |
 | `manage-project` | Piloter automatiquement chaque tâche demandée : préparation proportionnée, exécution, suivi et validation dans un projet nouveau ou existant | [Ouvrir le skill](manage-project/SKILL.md) |
 | `design-blender-web` | Concevoir et intégrer des pages premium avec rendus Blender, scènes 3D interactives ou expériences immersives via MCP, adaptées au mobile et aux performances | [Ouvrir le skill](design-blender-web/SKILL.md) |
 | `migrate-python-to-rust` | Auditer une infrastructure Python et migrer ses composants pertinents vers Rust, avec préservation des contrats, mesures de performance et adoption progressive | [Ouvrir le skill](migrate-python-to-rust/SKILL.md) |
@@ -43,23 +43,23 @@ Conserver aussi les sous-dossiers présents dans le skill : `agents`, `reference
 
 1. Ouvrir le dossier du projet cible.
 2. Créer le dossier `.agents/skills` s’il n’existe pas.
-3. Y copier les dossiers des skills souhaités depuis `Creator_Skills`.
+3. Y copier les dossiers des skills souhaités depuis le dépôt.
 4. Si un dossier du même nom existe déjà, comparer son contenu avant de le remplacer.
 5. Ouvrir ce projet dans Codex, puis demander l’utilisation du skill comme dans les exemples ci-dessous.
 
-Copier directement les dossiers des skills sous `.agents/skills`, sans ajouter un niveau intermédiaire `Creator_Skills`.
+Copier directement les dossiers des skills sous `.agents/skills`, sans ajouter le dossier du dépôt comme niveau intermédiaire.
 
-### Copier les quatorze skills de ce dépôt depuis le terminal sur macOS/Linux
+### Copier les quinze skills de ce dépôt depuis le terminal sur macOS/Linux
 
-Les deux dossiers `create-printable-3d-model` et `create-local-french-proofreader` restent dans le dossier parent local ; ils ne sont pas présents dans ce dépôt. Les copier séparément depuis leur emplacement réel si nécessaire.
+Le correcteur `create-local-french-proofreader` est distribué séparément.
 
-Adapter les deux chemins avant d’exécuter ce bloc. `PROJECT_DIR` doit désigner un projet qui existe déjà. Le bloc ignore les dossiers déjà présents et ne les met pas à jour.
+Depuis la racine du dépôt, adapter le chemin du projet cible avant d’exécuter ce bloc. `PROJECT_DIR` doit désigner un projet qui existe déjà. Le bloc ignore les dossiers déjà présents et ne les met pas à jour.
 
 ```sh
 (
   set -eu
 
-  SKILLS_SOURCE="/Users/victor/Documents/GITHUB/Personal_Projects/Creator_Skills/Codex_ChatGPT_Skills"
+  SKILLS_SOURCE="$PWD"
   PROJECT_DIR="/chemin/vers/mon-projet"
 
   if [ ! -d "$PROJECT_DIR" ]; then
@@ -67,7 +67,7 @@ Adapter les deux chemins avant d’exécuter ce bloc. `PROJECT_DIR` doit désign
     exit 1
   fi
 
-  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
+  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-printable-3d-model create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
     if [ ! -f "$SKILLS_SOURCE/$skill/SKILL.md" ]; then
       printf 'Skill source introuvable : %s\n' "$skill"
       exit 1
@@ -76,7 +76,7 @@ Adapter les deux chemins avant d’exécuter ce bloc. `PROJECT_DIR` doit désign
 
   mkdir -p "$PROJECT_DIR/.agents/skills"
 
-  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
+  for skill in review-push audit-project-security design-professional-ui distribute-trusted-app create-tiktok-video-json create-printable-3d-model create-ats-cv-figma create-professional-branding manage-project design-blender-web migrate-python-to-rust optimize-seo-sea optimize-ai-credits setup-github-ci-cd brain; do
     destination="$PROJECT_DIR/.agents/skills/$skill"
     if [ -e "$destination" ] || [ -L "$destination" ]; then
       printf 'Déjà présent, conservé : %s\n' "$skill"
@@ -315,7 +315,7 @@ python3 .agents/skills/create-local-french-proofreader/scripts/build.py --downlo
 
 Importer `Local_French_Helper/v001/voltaire-local.user.js` dans Userscripts, ouvrir son popup une fois puis recharger la page. Le ciblage automatique s’appuie sur le bouton visible « Il n’y a pas de faute » pour isoler la phrase voisine. Un `--selector` vérifié peut le remplacer ; la sélection manuelle reste un recours sur les dispositions non reconnues. Le script inclut le portail et le domaine réel des exercices `apprentissage.appli3.projet-voltaire.fr`. Vérifier l’autorisation Userscripts sur ce dernier, garder une seule version activée et recharger après remplacement. Les dispositions ambiguës sont refusées ; les tests DOM ne prouvent pas à eux seuls le fonctionnement sur le site privé.
 
-Le moteur peut manquer certaines erreurs ou produire des faux positifs : l’absence de soulignement n’est pas une garantie grammaticale. Le skill distingue les tests du moteur, les fixtures DOM et le véritable test Safari/Projet Voltaire. Les [instructions Safari](../create-local-french-proofreader/references/safari-installation.md) précisent les étapes et limites.
+Le moteur peut manquer certaines erreurs ou produire des faux positifs : l’absence de soulignement n’est pas une garantie grammaticale. Le skill distingue les tests du moteur, les fixtures DOM et le véritable test Safari/Projet Voltaire. Les instructions Safari fournies avec le correcteur précisent les étapes et les limites.
 
 ### Application Windows/macOS
 
@@ -429,7 +429,7 @@ Si le dossier est accessible depuis la session, un skill peut aussi être utilis
 
 ```text
 Lis le skill situé à
-/Users/victor/Documents/GITHUB/Personal_Projects/Creator_Skills/Codex_ChatGPT_Skills/design-professional-ui/SKILL.md
+/chemin/vers/le-depot/design-professional-ui/SKILL.md
 et applique ses instructions à l’interface du projet actuellement ouvert.
 ```
 
