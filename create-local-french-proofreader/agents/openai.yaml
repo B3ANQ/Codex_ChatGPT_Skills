@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local French Grammar Helper"
+  short_description: "Local Safari proofreading with 800-ms H underlines"
+  default_prompt: "Use $create-local-french-proofreader to prepare a simple local French grammar helper for Safari on macOS and Projet Voltaire, identifying the visible sentence without selection and flashing detected errors for 0.8 seconds on each h press without changing the sentence or submitting exercise answers."
